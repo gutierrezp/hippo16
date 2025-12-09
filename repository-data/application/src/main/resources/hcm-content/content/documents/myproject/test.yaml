@@ -1,0 +1,52 @@
+/content/documents/myproject/test:
+  jcr:primaryType: hippo:handle
+  jcr:mixinTypes: ['hippo:versionInfo', 'mix:referenceable']
+  jcr:uuid: c69459c7-d46a-4eea-b605-498960deb55f
+  hippo:versionHistory: fa87800d-1902-42cc-966e-7f7758da2c01
+  /test[1]:
+    jcr:primaryType: myproject:pedrus
+    jcr:mixinTypes: ['mix:referenceable']
+    jcr:uuid: 85e4f435-8c8a-4ad0-874b-9861f09c40c0
+    hippo:availability: []
+    hippostd:retainable: false
+    hippostd:state: draft
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:20:41.694Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:20:41.695Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippotranslation:id: 451bb701-0582-4529-a7ed-74c8fde7a65a
+    hippotranslation:locale: en
+    myproject:string: test
+    myproject:text: test
+  /test[2]:
+    jcr:primaryType: myproject:pedrus
+    jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+    jcr:uuid: 918775a3-854e-441c-a902-ff3043ebc736
+    hippo:availability: [preview]
+    hippostd:retainable: false
+    hippostd:state: unpublished
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:20:41.694Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:20:47.383Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippotranslation:id: 451bb701-0582-4529-a7ed-74c8fde7a65a
+    hippotranslation:locale: en
+    myproject:string: test
+    myproject:text: test
+  /test[3]:
+    jcr:primaryType: myproject:pedrus
+    jcr:mixinTypes: ['mix:referenceable']
+    jcr:uuid: a59f4f38-b676-4693-b90f-70f011b582b0
+    hippo:availability: [live]
+    hippostd:retainable: false
+    hippostd:state: published
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:20:41.694Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:20:47.383Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippostdpubwf:publicationDate: 2025-11-18T11:20:56.471Z
+    hippostdpubwf:publishedBy: admin
+    hippotranslation:id: 451bb701-0582-4529-a7ed-74c8fde7a65a
+    hippotranslation:locale: en
+    myproject:string: test
+    myproject:text: test

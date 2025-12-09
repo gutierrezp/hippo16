@@ -1,0 +1,59 @@
+/content/documents/myproject/test-author:
+  jcr:primaryType: hippo:handle
+  jcr:mixinTypes: ['hippo:named', 'hippo:versionInfo', 'mix:referenceable']
+  jcr:uuid: d7d4d5ff-1a62-44ee-9218-b434236b326e
+  hippo:name: Test Author
+  hippo:versionHistory: 24c9acd9-6114-4061-99b5-9cea163dc021
+  /test-author[1]:
+    jcr:primaryType: myproject:repedrus
+    jcr:mixinTypes: ['mix:referenceable']
+    jcr:uuid: 16a373ac-b591-4166-b909-8ff8f081c4ae
+    hippo:availability: []
+    hippostd:retainable: false
+    hippostd:state: draft
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:22:46.410Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:22:46.410Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippotranslation:id: 3756b749-dbdb-45e4-b513-7538bd27e3d4
+    hippotranslation:locale: en
+    myproject:string: Test Assessments
+    /myproject:mirror:
+      jcr:primaryType: hippo:mirror
+      hippo:docbase: c69459c7-d46a-4eea-b605-498960deb55f
+  /test-author[2]:
+    jcr:primaryType: myproject:repedrus
+    jcr:mixinTypes: ['mix:referenceable', 'mix:versionable']
+    jcr:uuid: 1f2d8c94-1fb0-48b9-867a-8159d961fb51
+    hippo:availability: [preview]
+    hippostd:retainable: false
+    hippostd:state: unpublished
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:22:46.410Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:22:53.680Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippotranslation:id: 3756b749-dbdb-45e4-b513-7538bd27e3d4
+    hippotranslation:locale: en
+    myproject:string: Test Assessments
+    /myproject:mirror:
+      jcr:primaryType: hippo:mirror
+      hippo:docbase: c69459c7-d46a-4eea-b605-498960deb55f
+  /test-author[3]:
+    jcr:primaryType: myproject:repedrus
+    jcr:mixinTypes: ['mix:referenceable']
+    jcr:uuid: 5658db77-0e8e-4d51-96aa-857f9a2fa7eb
+    hippo:availability: [live]
+    hippostd:retainable: false
+    hippostd:state: published
+    hippostdpubwf:createdBy: admin
+    hippostdpubwf:creationDate: 2025-11-18T11:22:46.410Z
+    hippostdpubwf:lastModificationDate: 2025-11-18T11:22:53.680Z
+    hippostdpubwf:lastModifiedBy: admin
+    hippostdpubwf:publicationDate: 2025-11-18T11:23:00.045Z
+    hippostdpubwf:publishedBy: admin
+    hippotranslation:id: 3756b749-dbdb-45e4-b513-7538bd27e3d4
+    hippotranslation:locale: en
+    myproject:string: Test Assessments
+    /myproject:mirror:
+      jcr:primaryType: hippo:mirror
+      hippo:docbase: c69459c7-d46a-4eea-b605-498960deb55f
